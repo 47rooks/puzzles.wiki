@@ -14,8 +14,8 @@ You need to install the uniseg package which is installer with pip. For the curi
 
 You will then need text-fabric and text-fabric data installer via pip
 
-`pip install text-fabric
-pip install text-fabric-data`
+`pip install text-fabric`
+`pip install text-fabric-data`
 
 Following this you will also need the sblgnt TF data file with any trailing punctuations stripped which was provided by Eliran Wong. This is provided in the add-ons-TF.zip file available at https://github.com/47rooks/bible-software-modules/blob/master/TF-Data/Unicode_no_punctuations.tf. Take the Unicode_no_punctuations.tf and install it in the text-fabric-data\greek\sblgnt directory.
 
