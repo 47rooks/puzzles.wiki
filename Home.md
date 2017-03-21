@@ -6,4 +6,15 @@ The code in this repo is pre-production.
 
 Realize that this information will change and that the changes may not be backward compatible. Hopefully that will not matter as it should just be a matter of removing the old modules and if I've got around to it installing the production ones with pip.
 
-wordsearch.py relies upon the puzzles.core package available in this repo, and the bibleutils package available https://github.com/47rooks/bible-utilities/tree/master/bibleutils.
+wordsearch.py, in the puzzles.wordsearch package relies upon the puzzles.core package, available in this repo, and the bibleutils package available https://github.com/47rooks/bible-utilities/tree/master/bibleutils. This only amounts in the end to three .py files.
+
+1. from puzzles.wordsearch wordsearch.py
+2. from puzzles.core etcbc.py
+3. from bibleutils versification.py
+
+The simplest way to get all these is to clone the two repos, puzzles and bible-utilities.
+
+Now these need to be made available to the the Jupyter notebook. The simplest way I know to do that is to set PYTHONPATH to the top level package directories, and then boot the notebook server with the environment set. On Windows I did it this way 
+
+`PYTHONPATH=C:\Users\<USER>\github\bible-utilities;C:\Users\<USER>\github\puzzles`
+`jupyter notebook`
