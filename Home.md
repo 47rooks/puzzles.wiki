@@ -8,7 +8,7 @@ Realize that this information will change and that the changes may not be backwa
 
 This is all Python 3.6.
 
-You also need to install the uniseg package which is installer with pip. For the curious it is required to segment Unicode strings by grapheme according to Unicode Annex 29. Just do
+You need to install the uniseg package which is installer with pip. For the curious it is required to segment Unicode strings by grapheme according to Unicode Annex 29. Just do
 
 `pip install uniseg`
 
@@ -25,4 +25,6 @@ Now these need to be made available to the the Jupyter notebook. The simplest wa
 `PYTHONPATH=C:\Users\<USER>\github\bible-utilities;C:\Users\<USER>\github\puzzles`
 `jupyter notebook`
 
-Next you need to get the Jupyter notebook.
+Next you need to get the Jupyter notebook which is in yet another repo bible-software-modules at https://github.com/47rooks/bible-software-modules, in the TF-Notebooks folder. Put this file wherever you have your notebooks and find it in the Jupyter browser and open it.
+
+At this point the notebook should be self-explanatory.
