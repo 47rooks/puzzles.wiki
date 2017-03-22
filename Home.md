@@ -17,8 +17,6 @@ You will then need text-fabric and text-fabric data installer via pip
 `pip install text-fabric`
 `pip install text-fabric-data`
 
-Following this you will also need the sblgnt TF data file with any trailing punctuations stripped which was provided by Eliran Wong. This is provided in the add-ons-TF.zip file available at https://github.com/47rooks/bible-software-modules/blob/master/TF-Data/Unicode_no_punctuations.tf. Take the Unicode_no_punctuations.tf and install it in the text-fabric-data\greek\sblgnt directory.
-
 wordsearch.py, in the puzzles.wordsearch package relies upon the puzzles.core package, available in this repo, and the bibleutils package available https://github.com/47rooks/bible-utilities/tree/master/bibleutils. This only amounts in the end to three .py files.
 
 1. from puzzles.wordsearch wordsearch.py
