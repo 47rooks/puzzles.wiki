@@ -15,6 +15,7 @@ You need to install the uniseg package which is installer with pip. For the curi
 You will then need text-fabric and text-fabric data installer via pip
 
 `pip install text-fabric`
+
 `pip install text-fabric-data`
 
 wordsearch.py, in the puzzles.wordsearch package relies upon the puzzles.core package, available in this repo, and the bibleutils package available https://github.com/47rooks/bible-utilities/tree/master/bibleutils. This only amounts in the end to three .py files.
